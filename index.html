@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIGH28 / ふたば — MIX Artist &amp; Composer</title>
+<meta name="description" content="HIGH28（ふたば）。歌ってみたのMIXから作曲まで手がけるMIX師／作曲家。">
+<meta name="theme-color" content="#2bd0ff">
+
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://high28hutaba.github.io/high28/">
+<meta property="og:title" content="HIGH28 / ふたば — MIX Artist &amp; Composer">
+<meta property="og:description" content="歌ってみたのMIXから、作曲まで。基本何でもする学生DTMer。">
+<meta property="og:site_name" content="HIGH28">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://high28hutaba.github.io/high28/assets/img/og.jpg">
+<meta name="twitter:image" content="https://high28hutaba.github.io/high28/assets/img/og.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b49aff'/%3E%3Cpath d='M18 46V18h7v11h14V18h7v28h-7V35H25v11z' fill='%23ffffff'/%3E%3C/svg%3E">
+
+<link rel="preload" as="image" href="assets/img/high28-logo.webp">
+<link rel="preload" as="image" href="assets/img/chibi-solo.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/theme.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "HIGH28",
+  "alternateName": "ふたば",
+  "jobTitle": "MIX Artist / Composer",
+  "description": "歌ってみたのMIXから作曲まで手がけるMIX師。",
+  "sameAs": [
+    "https://x.com/High28Hutaba",
+    "https://www.youtube.com/@High28hutaba",
+    "https://soundcloud.com/high28",
+    "https://discord.high28.net/"
+  ]
+}
+</script>
+</head>
+
+<body id="top">
+
+<!-- ============ Loader ============ -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <img src="assets/img/high28-logo.webp" alt="HIGH28" width="1400" height="351" class="loader-logo">
+    <div class="loader-track"><div id="loaderBar" class="loader-bar"></div></div>
+  </div>
+</div>
+
+<!-- ============ Scroll progress ============ -->
+<div class="scroll-progress" aria-hidden="true">
+  <div id="progress" class="scroll-progress-bar"></div>
+</div>
+
+<!-- ============ Header ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="HIGH28">
+      <img src="assets/img/high28-logo.webp" alt="HIGH28" width="136" height="34" class="brand-logo">
+    </a>
+
+    <nav class="main-nav" aria-label="メインナビゲーション">
+      <a href="#works" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <span>Works</span>
+      </a>
+      <a href="#about" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        <span>About</span>
+      </a>
+      <a href="#group" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6"/><path d="M17.5 14.5A6.5 6.5 0 0 1 22 20"/></svg>
+        <span>Group</span>
+      </a>
+      <a href="#links" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l2.5-2.5a5 5 0 0 0-7-7L11.5 5.5"/><path d="M14 11a5 5 0 0 0-7.5-.5L4 13a5 5 0 0 0 7 7l1.5-1.5"/></svg>
+        <span>Links</span>
+      </a>
+      <a href="#contact" class="nav-link nav-cta">
+        <span>Contact</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </nav>
+
+    <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">
+      <svg id="iconOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      <svg id="iconClose" class="is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div id="mobileNav" class="mobile-nav is-hidden">
+    <nav class="container" aria-label="モバイルナビゲーション">
+      <a href="#works">Works</a>
+      <a href="#about">About</a>
+      <a href="#group">Group</a>
+      <a href="#links">Links</a>
+      <a href="#contact" class="mobile-nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ Hero ============ -->
+  <section class="page-header">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="gradient-overlay" aria-hidden="true"></div>
+
+    <div class="container title-content">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow"><span class="eyebrow-dot"></span>MIX Artist / Composer</p>
+
+          <h1 class="hero-title" data-reveal>
+            <img src="assets/img/high28-logo.webp" alt="HIGH28" width="1400" height="351" fetchpriority="high" decoding="async">
+          </h1>
+
+          <div class="hero-names" data-reveal style="--i: 1">
+            <p class="hero-jp">ふたば</p>
+            <p class="subtitle">Vocal Mix / Mastering / Composition</p>
+          </div>
+
+          <p class="hero-lead" data-reveal style="--i: 2">
+            歌ってみたのMIXから、作曲まで。<br>
+            基本何でもする学生DTMer。
+          </p>
+
+          <a href="#works" class="pill-gradient hero-cta" data-reveal style="--i: 3">
+            View Works
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+
+          <ul class="social-icon" data-reveal style="--i: 4">
+            <li>
+              <span class="social-background" style="background-color:#0285ff"></span>
+              <a href="https://x.com/High28Hutaba" target="_blank" rel="noopener" aria-label="X (Twitter)">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg>
+              </a>
+            </li>
+            <li>
+              <span class="social-background" style="background-color:#ff5500"></span>
+              <a href="https://soundcloud.com/high28" target="_blank" rel="noopener" aria-label="SoundCloud">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="1.2" y="10.2" width="1.7" height="6" rx=".85"/><rect x="4.1" y="8.4" width="1.7" height="7.8" rx=".85"/><rect x="7" y="6.2" width="1.7" height="10" rx=".85"/><rect x="9.9" y="4.4" width="1.7" height="11.8" rx=".85"/><path d="M12.8 6.2c.5-.9 1.5-1.5 2.6-1.5 1.6 0 3 1.2 3.3 2.8.6-.3 1.4-.4 2.1-.4 1.9 0 3.5 1.5 3.5 3.4s-1.6 3.4-3.5 3.4h-8V6.2z"/></svg>
+              </a>
+            </li>
+            <li>
+              <span class="social-background" style="background-color:#ff1111"></span>
+              <a href="https://www.youtube.com/@High28hutaba" target="_blank" rel="noopener" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg>
+              </a>
+            </li>
+            <li>
+              <span class="social-background" style="background-color:#738adb"></span>
+              <a href="https://discord.high28.net/" target="_blank" rel="noopener" aria-label="Discord">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19 19 0 0 0 15.6 3l-.3.5a17 17 0 0 1 4.2 2.1 16.5 16.5 0 0 0-14.9 0A17 17 0 0 1 8.8 3.5L8.5 3a19 19 0 0 0-4.7 1.4C.9 8.6.1 12.7.5 16.7a19 19 0 0 0 5.8 2.9l1.2-1.6a12 12 0 0 1-1.9-.9l.5-.4a13.6 13.6 0 0 0 11.7 0l.5.4c-.6.4-1.2.7-1.9.9l1.2 1.6a19 19 0 0 0 5.8-2.9c.5-4.7-.8-8.8-3.1-12.3zM8.3 14.3c-1.1 0-2-1-2-2.3s.9-2.3 2-2.3 2 1 2 2.3-.9 2.3-2 2.3zm7.4 0c-1.1 0-2-1-2-2.3s.9-2.3 2-2.3 2 1 2 2.3-.9 2.3-2 2.3z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div id="chibiParallax" class="will-change-transform">
+            <div class="animate-float">
+              <img src="assets/img/chibi-solo.webp" alt="HIGH28（ふたば）の立ち絵" width="900" height="764" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Works (purple hook) ============ -->
+  <section id="works" class="hook hook-background">
+    <svg class="hook-top" viewBox="0 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#655a9d" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 V10"/></svg>
+    <svg class="hook-top" viewBox="5 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#aa88ff" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 t5 0 t5 0 V10"/></svg>
+
+    <div class="container hook-content">
+      <div class="section-header dark" data-reveal>Selected Works</div>
+      <div class="section-break bgdark"></div>
+
+      <div class="works-grid">
+        <a href="https://www.youtube.com/watch?v=uh2_Xy2BkPg" target="_blank" rel="noopener" class="work-card" data-reveal>
+          <div class="media-panel">
+            <div class="video-wrap">
+              <img src="assets/img/works/shoujo-a-328.webp" alt="少女A / 3×2=葉【歌ってみた】のサムネイル" width="1280" height="720" loading="lazy">
+              <span class="work-play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <h3>少女A</h3>
+                <p>3×2=葉 — Vocal Mix</p>
+              </div>
+              <span class="work-date">2026.10</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.youtube.com/watch?v=hV4nytrxdz4" target="_blank" rel="noopener" class="work-card" data-reveal style="--i: 1">
+          <div class="media-panel">
+            <div class="video-wrap">
+              <img src="assets/img/works/shoujo-rei-himari.webp" alt="少女レイ / 朝音ひまり【歌ってみた】のサムネイル" width="1280" height="720" loading="lazy">
+              <span class="work-play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <h3>少女レイ</h3>
+                <p>朝音ひまり — Vocal Mix</p>
+              </div>
+              <span class="work-date">2026.09</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ About (dark hook) ============ -->
+  <section id="about" class="hook background-dark-container">
+    <svg class="hook-top" viewBox="0 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#3e4245" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 V10"/></svg>
+    <svg class="hook-top" viewBox="5 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#262a2d" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 t5 0 t5 0 V10"/></svg>
+
+    <div class="container hook-content">
+      <div class="section-header color1" data-reveal>About</div>
+      <div class="section-break bgcolor1"></div>
+
+      <div class="about-grid">
+        <div data-reveal>
+          <h2 class="hook-subhead">とりあえず作りまくって<br>改善していく。</h2>
+
+          <div class="hook-text light about-body">
+            <p>
+              HIGH28（ふたば）は、歌ってみたのMIXから<br>
+              作曲までを手がけるMIX師／作曲家です。
+            </p>
+            <p>
+              声を前に出し、音の流れが自然に繋がること。<br>
+              イヤホンでもスピーカーでも、聴き終わったあとに<br>
+              「鳥肌が立つ」ような音を目指しています。<br>
+              （いい意味で）
+            </p>
+            <p class="about-note">
+              依頼MIX、イベント出演、コラボ、トラック制作の相談は
+              <a href="#contact">Contact</a> からどうぞ。
+            </p>
+          </div>
+        </div>
+
+        <dl class="info-list" data-reveal style="--i: 1">
+          <div><dt>Name</dt><dd>HIGH28 / ふたば</dd></div>
+          <div><dt>Role</dt><dd>MIX Artist, Composer</dd></div>
+          <div><dt>Based in</dt><dd>Japan</dd></div>
+          <div><dt>Genre</dt><dd>Vocal Mix / Mastering / Composition</dd></div>
+          <div>
+            <dt>Status</dt>
+            <dd class="status-live">
+              <span class="live-dot"><span class="live-ping"></span><span class="live-core"></span></span>
+              Available
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Services (feature wheel) ============ -->
+  <section id="services" class="hook wheel-background">
+    <div class="wheel" id="feature-container">
+      <div class="wheel-title">
+        <div class="wheel-title-inner">
+          <div class="text-hider"></div>
+          <div class="section-header color2">Services</div>
+          <div class="section-break bgcolor2"></div>
+        </div>
+      </div>
+
+      <div id="shape-top"></div>
+
+      <div class="shape-rail">
+        <div id="shape" class="shape">
+          <div class="circle"></div>
+          <div class="inner-circle"></div>
+          <div class="triangle"></div>
+        </div>
+      </div>
+
+      <div class="features" id="features">
+        <div class="feature">
+          <div class="feature-name color2">Vocal Mix</div>
+          <div class="feature-info">
+            声を前に出し、音の流れが自然に繋がるミックス。<br>
+            イヤホンでもスピーカーでも、聴き終わったあとに<br>
+          「鳥肌」として残る音へ整えます。
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-name color2">Mastering</div>
+          <div class="feature-info">
+            最終工程のマスタリング。トラックごとの質感を揃え、<br>
+            配信でもイベントでも破綻しない音圧と広がりに仕上げます。
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-name color2">Composition</div>
+          <div class="feature-info">
+            作曲・トラック制作。MIXで培った耳で、<br>
+            最後まで聴かせる構成と音の設計を組み立てます。
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-name color2">歌ってみた</div>
+          <div class="feature-info">
+            依頼MIX、イベント出演、コラボ、企画参加。<br>
+            個人名義のMIX・作曲とは別に、グループとしての活動もやってます。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Group (teal hook) ============ -->
+  <section id="group" class="hook hook-background2">
+    <svg class="hook-top" viewBox="0 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#225e60" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 V10"/></svg>
+    <svg class="hook-top" viewBox="5 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#32d6bf" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 t5 0 t5 0 V10"/></svg>
+
+    <div class="container hook-content">
+      <div class="section-header dark" data-reveal>Group</div>
+      <div class="section-break bgdark"></div>
+
+      <div class="group-grid">
+        <div data-reveal>
+          <h2 class="hook-subhead on-bright">堕天症候群</h2>
+
+          <p class="hook-text on-bright group-body">
+            所属している歌い手グループ。<br>
+            個人名義のMIX・作曲とは別に、<br>
+            グループとしての歌ってみたや<br>
+            企画に参加しています。
+          </p>
+
+          <p class="group-label">Group visual / 堕天症候群</p>
+
+          <a href="https://x.com/daten_official" target="_blank" rel="noopener" class="pill-dark">
+            X で見る
+            <span class="pill-dark-handle">@daten_official</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+
+        <div class="group-visual" data-reveal style="--i: 1">
+          <img src="assets/img/chibi-group.webp" alt="堕天症候群のキャラクター" width="571" height="983" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Links (dark hook, download cards) ============ -->
+  <section id="links" class="hook background-dark-container">
+    <svg class="hook-top" viewBox="0 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#3e4245" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 V10"/></svg>
+    <svg class="hook-top" viewBox="5 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#262a2d" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 t5 0 t5 0 V10"/></svg>
+
+    <div class="container hook-content">
+      <div class="section-header color2" data-reveal>Links</div>
+      <div class="section-break bgcolor2"></div>
+
+      <div class="downloads">
+        <a href="https://x.com/High28Hutaba" target="_blank" rel="noopener" class="download-container" data-reveal>
+          <div class="download-option animated-gradient">
+            <span class="static-download-text">X (Twitter)</span>
+          </div>
+          <ul class="download-included animated-gradient-text">
+            <li>日々の告知と雑談</li>
+            <li>@High28Hutaba</li>
+          </ul>
+        </a>
+
+        <a href="https://soundcloud.com/high28" target="_blank" rel="noopener" class="download-container" data-reveal style="--i: 1">
+          <div class="download-option tier-sc">
+            <span class="static-download-text">SoundCloud</span>
+          </div>
+          <ul class="download-included tier-sc-text">
+            <li>MIXアーカイブ</li>
+            <li>soundcloud.com/high28</li>
+          </ul>
+        </a>
+
+        <a href="https://www.youtube.com/@High28hutaba" target="_blank" rel="noopener" class="download-container" data-reveal style="--i: 2">
+          <div class="download-option tier-yt">
+            <span class="static-download-text">YouTube</span>
+          </div>
+          <ul class="download-included tier-yt-text">
+            <li>作曲 / 映像</li>
+            <li>@High28hutaba</li>
+          </ul>
+        </a>
+
+        <a href="https://discord.high28.net/" target="_blank" rel="noopener" class="download-container" data-reveal style="--i: 3">
+          <div class="download-option tier-dc">
+            <span class="static-download-text">Discord</span>
+          </div>
+          <ul class="download-included tier-dc-text">
+            <li>コミュニティ / 依頼窓口</li>
+            <li>discord.high28.net</li>
+          </ul>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Contact (purple hook) ============ -->
+  <section id="contact" class="hook hook-background">
+    <svg class="hook-top" viewBox="0 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#655a9d" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 V10"/></svg>
+    <svg class="hook-top" viewBox="5 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#aa88ff" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 t5 0 t5 0 V10"/></svg>
+
+    <div class="container hook-content">
+      <div class="section-header dark" data-reveal>Contact</div>
+      <div class="section-break bgdark"></div>
+
+      <div class="contact-row" data-reveal>
+        <div class="contact-copy">
+          <p class="contact-headline">依頼・コラボは、<br>お気軽に。</p>
+          <p class="hook-text on-bright contact-body">
+            MIX依頼、イベント出演、コラボ、楽曲のMIX／マスタリング。<br>
+            XのDMへどうぞ。
+          </p>
+        </div>
+
+        <a href="https://x.com/High28Hutaba" target="_blank" rel="noopener" class="pill-gradient contact-cta">
+          DM on X
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="site-footer">
+  <svg class="hook-top" viewBox="0 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#3e4245" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 V10"/></svg>
+  <svg class="hook-top" viewBox="5 0 15 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#000000" d="M0 10 V5 Q2.5 2.5 5 5 t5 0 t5 0 t5 0 t5 0 V10"/></svg>
+
+  <div class="footer-inner">
+    <p class="footer-statement" data-reveal>
+      CONGRATS!!<br>YOU REACHED<br><span class="color1">THE END!!!<br></span>...WHAT NOW??
+    </p>
+
+    <nav class="footer-links" aria-label="フッターナビゲーション" data-reveal style="--i: 1">
+      <a href="#works">Works</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#group">Group</a>
+      <a href="#links">Links</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="footer-base" data-reveal style="--i: 2">
+      <div class="footer-brand">
+        <span class="footer-logo" role="img" aria-label="HIGH28"></span>
+        <div>
+          <p class="footer-brand-name">HIGH28 / ふたば</p>
+          <p class="footer-brand-role">MIX Artist &amp; Composer</p>
+        </div>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="year">2026</span> HIGH28. All rights reserved.</p>
+
+      <a href="#top" class="footer-top">
+        Back to top
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
